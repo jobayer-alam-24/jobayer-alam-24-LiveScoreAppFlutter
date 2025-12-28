@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647107587214",
+    "project_id": "livescore-c44cf",
+    "storage_bucket": "livescore-c44cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647107587214:android:7c5c008e6eaed6f1eaaddf",
+        "android_client_info": {
+          "package_name": "com.jobayer.live_score"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAln7talR20-vKhOncXKlaDnIP2ijWnUUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
